@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="شعار راصد">
+  <rect width="48" height="48" rx="13" fill="#0E2F76"/>
+  <rect x="16.5" y="13" width="15" height="22" rx="3.5" stroke="#FFFFFF" stroke-width="2.4" fill="none"/>
+  <line x1="21" y1="31.5" x2="27" y2="31.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="31.5" cy="31.5" r="6.6" fill="#0E2F76" stroke="#AAC0E1" stroke-width="2.6"/>
+  <line x1="36.3" y1="36.3" x2="40" y2="40" stroke="#AAC0E1" stroke-width="2.6" stroke-linecap="round"/>
+</svg>
